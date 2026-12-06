@@ -1,0 +1,78 @@
+# Site config for the study site "Mô hình sinh và TTS". Build: mkdocs build --strict (see README.md).
+site_name: "Mô hình sinh và TTS: từ autoencoder đến flow matching"
+site_description: "Tài liệu tự học các phương pháp sinh nền tảng và các mô hình TTS dẫn đến F5-TTS, kèm nền tảng toán."
+site_url: https://nmnhut-it.github.io/mo-hinh-sinh-tts/
+repo_url: https://github.com/nmnhut-it/mo-hinh-sinh-tts
+repo_name: mo-hinh-sinh-tts
+
+theme:
+  name: material
+  language: vi
+  features:
+    - navigation.sections
+    - navigation.footer
+    - navigation.top
+    - navigation.indexes
+    - toc.follow
+    - search.highlight
+    - search.suggest
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: indigo
+      toggle:
+        icon: material/weather-night
+        name: Chuyển sang nền tối
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: indigo
+      toggle:
+        icon: material/weather-sunny
+        name: Chuyển sang nền sáng
+
+plugins:
+  - search
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.arithmatex:
+      generic: true
+  - toc:
+      permalink: true
+
+extra_javascript:
+  - javascripts/katex.js
+  - https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js
+  - https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js
+
+extra_css:
+  - https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css
+
+nav:
+  - Trang chủ: index.md
+  - Nền tảng toán:
+      - toan/01-vector-ma-tran.md
+      - toan/02-dinh-thuc.md
+      - toan/03-dao-ham-jacobian.md
+      - toan/04-xac-suat.md
+      - toan/05-doi-bien.md
+      - toan/06-likelihood-entropy-kl.md
+      - toan/07-phuong-trinh-vi-phan.md
+  - Các chặng:
+      - chang/01-autoencoder-vae.md
+      - chang/02-gan.md
+      - chang/03-tu-hoi-quy-wavenet.md
+      - chang/04-normalizing-flow.md
+      - chang/05-diffusion-cfg.md
+      - chang/06-flow-matching.md
+      - chang/07-kien-truc.md
+      - chang/08-token-am-thanh.md
+      - chang/09-mo-hinh-tts.md
+      - chang/10-f5-tts.md
+      - chang/tong-ket.md
+  - Nguồn tham khảo: nguon-tham-khao.md
